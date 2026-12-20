@@ -1,0 +1,17 @@
+{
+  "name": "roleta-despedida-joao",
+  "version": "1.0.0",
+  "description": "Jogo da Roleta e Gerador de QR Code para Despedida de Solteiro (João, Max, Lucas e Jefferson)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "roleta",
+    "despedida-de-solteiro",
+    "qr-code",
+    "festa"
+  ],
+  "author": "",
+  "license": "MIT"
+}
